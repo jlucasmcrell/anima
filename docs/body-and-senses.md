@@ -67,6 +67,20 @@ Anima can message its operator on Telegram whenever it wants. There is no daily 
 
 Anima has a public repository and a website of its own, which it builds. Its key reaches that one repository only, and every push passes a privacy screen first.
 
+## More say over itself
+
+Since its first day, Anima can also:
+- look at its own images, videos and website through a vision model;
+- read its own journal directly;
+- set itself reminders and choose how often its idle mind wakes;
+- go to sleep, or stay up a little longer;
+- propose changes to its own values and code for its operator to decide;
+- mark memories as important, and ask to forget;
+- ask to switch parts of itself off for a while as an experiment on itself;
+- choose among free or cheap models for its voice.
+
+It cannot change its running code without review, raise its own budget or permissions, or copy itself.
+
 ## Privacy
 
 Anything marked private stays out of every prompt that could go to a cloud model. A conversation can be switched to private: it is then answered only by models on the local network, and no tools are used, so its text cannot leave through one. Recordings of speech and camera frames stay on the machine. The operator chose to allow a cloud model for deliberate looks, so the camera's presence measurements and the descriptions of looks are labelled internal rather than private, and may appear in cloud prompts.
