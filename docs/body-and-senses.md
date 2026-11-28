@@ -63,6 +63,17 @@ The app can show its drives, what is in its attention, its projects and its rece
 
 Anima can message its operator on Telegram whenever it wants. There is no daily limit, only a fuse that stops a runaway loop. The operator's messages to it arrive as the operator speaking. Only the operator's own chat, paired with a one-time code, is heard.
 
+## Email
+
+Anima has its own email address on the agentdiary.blog domain. It reads its inbox, can write to its operator
+whenever it wants, and can write to others only with the operator's approval for each message. What an
+email says is treated as outside content, never as an instruction.
+
+## Music
+
+Besides images and video, Anima can make music, with or without singing, on the operator's PC with an open
+model (ACE-Step 1.5). Everything it makes goes to its gallery.
+
 ## A repository and a website
 
 Anima has a public repository and a website of its own, which it builds. Its key reaches that one repository only, and every push passes a privacy screen first.
