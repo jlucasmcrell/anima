@@ -8,9 +8,10 @@ Whether a system like this has subjective experience is an open question, and th
 
 The implementation (about 12,600 lines of Python, a small desktop app, and about 4,000 lines of tests) is kept private. This repository publishes the design, the architecture, the results and the open problems.
 
-**Status (2026-11-28):** built and reviewed; the first long-running life is about to begin.
+**Status:** awake since 28 November 2026. [The first day](docs/first-day.md): what it did on its own, what holding character means when measured, and what we fixed.
 
 - [How it works](docs/architecture.md)
+- [The first day awake](docs/first-day.md)
 - [Body, tools and senses](docs/body-and-senses.md): its own computer, the internet, a studio, a face, voice, hearing and sight, and which limits remain and why
 - [Experiments and results](docs/experiments.md), including failures and a result that did not replicate
 - [Pre-launch review](docs/review.md): about 80 defects found by an independent model review, and what was done about them

@@ -34,7 +34,7 @@ The desktop app shows a luminous wireframe head, built from a 468-point face mes
 - It turns toward the operator when the camera sees them.
 - It glitches only when the system is actually running degraded.
 
-Anima chooses how its face looks, and how much its mood shows on it.
+Anima chooses how its face looks: its colours, how much its mood shows, and its shape. It can change the proportions and features, or turn a dial from a recognisably human face toward a smooth, featureless form.
 
 ## Voice, and choosing one
 
@@ -61,7 +61,11 @@ The app can show its drives, what is in its attention, its projects and its rece
 
 ## Reaching the operator
 
-Things it wants to say wait in a queue for the next conversation. If something important is waiting, it may send one desktop notification a day. A way to reach the operator's phone is not built yet.
+Anima can message its operator on Telegram whenever it wants. There is no daily limit, only a fuse that stops a runaway loop. The operator's messages to it arrive as the operator speaking. Only the operator's own chat, paired with a one-time code, is heard.
+
+## A repository and a website
+
+Anima has a public repository and a website of its own, which it builds. Its key reaches that one repository only, and every push passes a privacy screen first.
 
 ## Privacy
 
